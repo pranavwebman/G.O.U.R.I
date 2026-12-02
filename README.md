@@ -49,5 +49,7 @@ Both files are created with owner-only permissions.
 ### 6. Fast Mode
 Set the `GOURI_FAST` environment variable to skip all terminal effects. Useful for scripting, slow terminals, or CI environments.
 
+python3 -m pip install --user rich
+
 ```bash
 export GOURI_FAST=1
